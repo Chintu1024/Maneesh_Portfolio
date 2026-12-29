@@ -254,7 +254,7 @@ nav a:hover, nav a.active { color: var(--ivory); }
 .skill p { color: var(--muted); font-size: 0.92rem; font-weight: 300; }
 
 /* Projects: posters */
-.posters { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .poster {
   position: relative; background: linear-gradient(160deg, #15131a 0%, #0b0b0f 100%); border: 1px solid var(--line);
   padding: 34px 30px 30px; min-height: 460px; display: flex; flex-direction: column; overflow: hidden;
@@ -550,8 +550,8 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
     <h2 class="ch-title">The <em>Toolkit</em></h2>
   </div>
   <div class="skills reveal">
-    <div class="skill"><h4>Agents, Search &amp; Evals</h4><p>Claude API, Voyage AI embeddings, multi-agent systems, tool use and function calling, structured outputs, pgvector hybrid search, ranking (recall@k, precision@k), adversarial test sets, LLM evals, daily work with AI coding agents.</p></div>
-    <div class="skill"><h4>GenAI &amp; LLMs</h4><p>RAG, LangChain, FAISS, Hugging Face Transformers, prompt engineering, LLM fine-tuning (LoRA, PEFT), agentic workflows, chatbot development.</p></div>
+    <div class="skill"><h4>Agents, Search &amp; Evals</h4><p>Claude API, LangGraph, Model Context Protocol (MCP), Voyage AI embeddings, multi-agent systems, tool use and function calling, structured outputs, pgvector hybrid search, ranking (recall@k, precision@k), adversarial test sets, LLM evals, daily work with AI coding agents.</p></div>
+    <div class="skill"><h4>GenAI &amp; LLMs</h4><p>RAG, LangChain, Gemini API, OpenAI API, FAISS, Hugging Face Transformers, prompt engineering, LLM fine-tuning (LoRA, PEFT), agentic workflows, chatbot development.</p></div>
     <div class="skill"><h4>Languages &amp; Backend</h4><p>Python, SQL, TypeScript, JavaScript · FastAPI, Flask, Django, Node.js, React, WebSockets, REST APIs.</p></div>
     <div class="skill"><h4>Data &amp; Databases</h4><p>PostgreSQL (job queues, pgvector, query optimization), MySQL, BigQuery, Pandas, NumPy, ETL pipelines, data cleaning and preprocessing.</p></div>
     <div class="skill"><h4>Cloud &amp; Delivery</h4><p>GCP, Microsoft Azure (AI Engineer Associate, certified), AWS S3 · Docker, Docker Compose, GitHub Actions CI/CD with health checks and automatic rollback, Cloudflare, MLflow.</p></div>
@@ -580,21 +580,13 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
       <div class="stat">End-to-end<small>RAG pipeline</small></div>
       <div class="stack">Python · FastAPI · LangChain · FAISS · Hugging Face · MLflow</div>
     </article>
-    <article class="poster reveal">
+    <article class="poster reveal d2">
       <span class="genre">Deep Learning · Audio</span>
       <h3>Speech Emotion Recognition</h3>
       <p>A hybrid CNN-RNN system that classifies emotion from speech in real time, trained on MFCC and spectrogram features from 10,000+ labeled samples and deployed as a live Streamlit app.</p>
       <div class="stat">85%+<small>classification accuracy</small></div>
       <div class="stack">Python · CNN · RNN · MFCC · Streamlit</div>
       <a class="gh" href="https://github.com/Chintu1024/Speech-Emotion-Recognizer-using-Machine-Learning-ALgorithms" target="_blank" rel="noopener">View on GitHub</a>
-    </article>
-    <article class="poster reveal d1">
-      <span class="genre">NLP · Classification</span>
-      <h3>Spam Mail Detection</h3>
-      <p>Benchmarks Naïve Bayes, SVM, and CNN models on large email datasets, served through a Flask web app, with Power BI dashboards for non-technical stakeholders.</p>
-      <div class="stat">95%+<small>detection accuracy</small></div>
-      <div class="stack">Python · scikit-learn · CNN · Flask · Power BI</div>
-      <a class="gh" href="https://github.com/Chintu1024/Spam-Mail-Detection" target="_blank" rel="noopener">View on GitHub</a>
     </article>
   </div>
 </section>
