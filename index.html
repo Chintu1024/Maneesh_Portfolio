@@ -254,7 +254,7 @@ nav a:hover, nav a.active { color: var(--ivory); }
 .skill p { color: var(--muted); font-size: 0.92rem; font-weight: 300; }
 
 /* Projects: posters */
-.posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.posters { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
 .poster {
   position: relative; background: linear-gradient(160deg, #15131a 0%, #0b0b0f 100%); border: 1px solid var(--line);
   padding: 34px 30px 30px; min-height: 460px; display: flex; flex-direction: column; overflow: hidden;
@@ -501,7 +501,7 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
   </div>
   <div class="scenes">
     <article class="scene reveal">
-      <div class="scene-meta"><span class="tag">Scene 03 · Now</span>Sep 2026 – Present</div>
+      <div class="scene-meta"><span class="tag">Scene 03 · Now</span>Nov 2026 – Present</div>
       <div>
         <h3>AI/ML Engineer</h3>
         <p class="where">Effulgent Inc · Prosper, TX</p>
@@ -567,13 +567,20 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
   </div>
   <div class="posters">
     <article class="poster reveal">
+      <span class="genre">RAG · Evaluation</span>
+      <h3>RAGOps</h3>
+      <p>A production-style RAG platform with asynchronous ingestion, hybrid retrieval, reranking, Prometheus metrics, and a React operations console. Benchmarked BM25, dense retrieval, RRF, and a cross-encoder on SciFact (5,183 documents, 300 held-out queries); RRF led.</p>
+      <div class="stat">0.8059<small>Recall@10 with RRF, offline benchmark</small></div>
+      <div class="stack">FastAPI · PostgreSQL/pgvector · Redis · React · Prometheus</div>
+    </article>
+    <article class="poster reveal d1">
       <span class="genre">GenAI · RAG</span>
       <h3>GenAI Knowledge Assistant</h3>
       <p>Answers questions over uploaded documents using retrieval-augmented generation, built during a graduate practicum with production-style architecture and documentation.</p>
       <div class="stat">End-to-end<small>RAG pipeline</small></div>
       <div class="stack">Python · FastAPI · LangChain · FAISS · Hugging Face · MLflow</div>
     </article>
-    <article class="poster reveal d1">
+    <article class="poster reveal">
       <span class="genre">Deep Learning · Audio</span>
       <h3>Speech Emotion Recognition</h3>
       <p>A hybrid CNN-RNN system that classifies emotion from speech in real time, trained on MFCC and spectrogram features from 10,000+ labeled samples and deployed as a live Streamlit app.</p>
@@ -581,7 +588,7 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
       <div class="stack">Python · CNN · RNN · MFCC · Streamlit</div>
       <a class="gh" href="https://github.com/Chintu1024/Speech-Emotion-Recognizer-using-Machine-Learning-ALgorithms" target="_blank" rel="noopener">View on GitHub</a>
     </article>
-    <article class="poster reveal d2">
+    <article class="poster reveal d1">
       <span class="genre">NLP · Classification</span>
       <h3>Spam Mail Detection</h3>
       <p>Benchmarks Naïve Bayes, SVM, and CNN models on large email datasets, served through a Flask web app, with Power BI dashboards for non-technical stakeholders.</p>
@@ -599,9 +606,12 @@ footer { text-align: center; padding: 30px 24px 50px; font-family: var(--mono); 
     <h2 class="ch-title">Credentials</h2>
   </div>
   <div class="certs">
+    <div class="cert reveal"><h4>LangChain Certified Agent Engineer</h4><span>LangChain · Dec 2026</span></div>
     <div class="cert reveal"><h4>Claude Certified Developer, Foundations</h4><span>Anthropic · Dec 2026 · <a href="https://www.credly.com/badges/74823452-ef1b-414c-bfc4-aaec60f6241e/public_url" target="_blank" rel="noopener">Verify</a></span></div>
-    <div class="cert reveal"><h4>Microsoft Certified: Azure AI Engineer Associate</h4><span>Microsoft</span></div>
     <div class="cert reveal"><h4>ChatGPT Deployment Practitioner</h4><span>OpenAI Partner Network · Nov 2026</span></div>
+    <div class="cert reveal"><h4>Google Cloud Certified Professional Cloud Architect</h4><span>Google Cloud · Oct 2025</span></div>
+    <div class="cert reveal"><h4>AWS Certified Machine Learning, Specialty</h4><span>Amazon Web Services · Jun 2025</span></div>
+    <div class="cert reveal"><h4>Microsoft Certified: Azure AI Engineer Associate</h4><span>Microsoft</span></div>
     <div class="cert reveal"><h4>Generative AI with Large Language Models</h4><span>DeepLearning.AI · Coursera</span></div>
   </div>
 </section>
